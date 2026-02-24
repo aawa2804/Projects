@@ -1,4 +1,4 @@
 # Projects
 List of running projects on my infrastructure
 <br>
-Testing Gitbash
+Testing GitBASH
